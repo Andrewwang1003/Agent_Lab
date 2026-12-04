@@ -1,0 +1,32 @@
+12/2
+- NLP allows machines to understand and interpret human language
+- LLMs are subset of NLP that are massive in size, training data, and can do a lot of tasks with minimal training
+- NLP can classify and breakdown sentences, even generating text
+- There are transformer models that are already pre-trained that can be incorporated with task in a program. 
+these are traditional NLPs that are mostly used.
+- commo usages are to search databases and display relevant information. (It can understand what is relevant)
+- auto-regressive, auto-encoding, and sequence-to-sequence transformer models are the main 3 transformer models
+- transformers get better when they are trained on more data
+- transformers are trained in 2 steps, pretraining(trains itself with randomized weights). Fine tuning where humans perform task specific training 
+- transfer learning is when you finetune a pretrained model for a specific task
+- models have 2 sides encoders which are good for finding meaning and decoders which are good for generating text.
+- specific tasks can call for focus on one aspect, leading to decoder, encoder and sequence models (sequence is both)
+- the attention layer just puts importance to certain words
+- encoder use bidirectional approach (surrounding context), and are good at finding understanding 
+- decode uses left to right approach, and are good at predicitng the next word in a sequence
+- token classification assigns a label to words to catagorize and give definition
+- transformers know what to write by looking at the tokens to form context, determining the chance of next token, and choosing which tokens, and deciding
+when to stop generation
+- togits are raw probablity attached to each word
+- temperature proccess these logits and the larger makes choices more/less creativity (relative to 1)
+- top-p makes it so the transformer only looks at certain amount of words by relevance. 
+- to reduce repetition Presence Penalty(applies a penality when word is reused) and frequency penalty(each usage of each word lowers the chance) are there to prevent reuse of same word 
+- contorl lenght by tokens, stop sequence(what pattern to stop), or natural ending
+- Beam Search just divides the work so its faster and better coherence
+- we can split text by word, characters, and sub-words, where each are given meaning: best is sub-words
+- LLMs predict the next word, and assign a probablity for the next word based on the context and the append that word
+- Greedy algorithms are used to find the next word, then discard other options, then look again for the next until done
+- only considers one word at a time, and not the total affect of the sequence, which means that the overall sentence wasn't the best
+- In beam search, which looks at possiblities, it looks at the best probabilties for each token, and then recursively does that until ending to find the overall best. 
+- Top-k sampling selects a token randomly from the likely options. The temperature controls how the probablity of these likely options
+- Top-p sampling gives a cutoff for the probability of the next token. It adds the probability of the next tokens until p% and then randomly selects from there

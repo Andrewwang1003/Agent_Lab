@@ -4,3 +4,5 @@ __pycache__/
 .env
 .DS_Store
 claude-quickstart/
+vibe_coding/todo/tasks.json
+.pytest_cache/
